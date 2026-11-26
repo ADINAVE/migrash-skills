@@ -1,0 +1,8 @@
+{
+  "name": "migrash",
+  "owner": { "name": "Adi Nave" },
+  "metadata": { "description": "הסקילים של קורס קלוד קוד במועדון המגרש", "version": "1.0.0" },
+  "plugins": [
+    { "name": "migrash", "source": "./plugins/migrash", "description": "דף מכירה, קופי, עיצוב, מודעות, דוחות וסוכנים, בעברית", "version": "1.0.0" }
+  ]
+}
